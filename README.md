@@ -1,4 +1,4 @@
-# bongoDev — K3s Kubernetes on AWS EC2 (1 Server + 2 Workers)
+# K3s Kubernetes on AWS EC2 (1 Server + 2 Workers)
 
 **Version:** v2.0 · **Updated:** 2026-11-27 · **Application:** `docker.io/bongodev/task-manager:latest` · **Application port:** `80` · **Kubernetes NodePort:** `30080`.
 
