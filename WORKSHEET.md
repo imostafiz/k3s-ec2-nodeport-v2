@@ -1,6 +1,5 @@
-# Student Worksheet — K3s EC2 and NodePort
+# K3s EC2 and NodePort
 
-Name: ______________________ Date: _______________
 
 ## Checklist
 
