@@ -16,14 +16,3 @@
 - [ ] Scale the separate stateless Nginx demo to 5 and observe placement.
 - [ ] Delete lab namespace without uninstalling the cluster.
 
-## My observations
-
-Server IP: __________ Worker 1 IP: __________ Worker 2 IP: __________
-
-Pod node before deletion: __________; after deletion: __________
-
-What component picked the Node? __________________________
-
-What maintained the replica count? ________________________
-
-If the Pod only runs on Worker 1, why does Worker 2:30080 respond? ________________________
